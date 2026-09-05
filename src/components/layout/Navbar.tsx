@@ -4,11 +4,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
 const navLinks = [
-  { path: '/team', label: 'TEAM' },
-  { path: '/fleet', label: 'FLEET' },
-  { path: '/racing', label: 'RACING' },
-  { path: '/media', label: 'MEDIA' },
-  { path: '/partners', label: 'PARTNERS' },
+  { path: '/team', label: 'КОМАНДА' },
+  { path: '/fleet', label: 'ФЛОТ' },
+  { path: '/racing', label: 'ГОНКИ' },
+  { path: '/media', label: 'МЕДИА' },
+  { path: '/partners', label: 'ПАРТНЁРЫ' },
 ];
 
 export function Navbar() {
@@ -69,7 +69,7 @@ export function Navbar() {
               to="/contact"
               className="hidden md:block text-xs font-mono tracking-widest text-muted hover:text-white transition-colors duration-200"
             >
-              CONTACT
+              КОНТАКТЫ
             </Link>
 
             <button
@@ -150,7 +150,7 @@ function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                   className="block text-center py-3 bg-accent text-background font-display font-semibold text-sm tracking-wide rounded-md"
                   onClick={onClose}
                 >
-                  CONTACT
+                  КОНТАКТЫ
                 </Link>
               </div>
             </div>

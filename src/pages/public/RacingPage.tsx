@@ -37,7 +37,7 @@ export function RacingPage() {
         <section className="section bg-background-secondary">
           <div className="container">
             <h2 className="font-display font-bold text-2xl text-white mb-8">
-              TEAM RECORDS
+              РЕКОРДЫ КОМАНДЫ
             </h2>
             <div className="bg-surface border border-border-subtle rounded-lg p-6">
               <Leaderboard entries={leaderboardEntries} />
@@ -49,7 +49,7 @@ export function RacingPage() {
         <section className="section bg-background">
           <div className="container">
             <h2 className="font-display font-bold text-2xl text-white mb-8">
-              EVENTS
+              СОБЫТИЯ
             </h2>
             
             {events.length > 0 ? (
@@ -71,7 +71,7 @@ export function RacingPage() {
                   <Trophy className="w-12 h-12 text-muted" />
                 </div>
                 <p className="font-mono text-sm text-muted mb-2">
-                  RACING SEASON — COMING SOON
+                  СЕЗОН ГОНОК — СКОРО
                 </p>
                 <p className="text-muted text-sm max-w-md mx-auto">
                   Соревнования будут добавлены по мере участия команды.

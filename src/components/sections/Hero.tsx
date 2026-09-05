@@ -85,10 +85,10 @@ export function Hero() {
       <div className="absolute bottom-0 left-0 right-0 z-20 border-t border-border-subtle bg-background/50 backdrop-blur-sm">
         <div className="container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 py-4 md:py-6">
-            <TelemetryItem label="TEAM" value="01" icon={<Users className="w-4 h-4" />} />
-            <TelemetryItem label="ESTABLISHED" value="2026" />
-            <TelemetryItem label="DISCIPLINE" value="FPV RACING" />
-            <TelemetryItem label="BASE" value="TATARSTAN" />
+            <TelemetryItem label="КОМАНДА" value="01" icon={<Users className="w-4 h-4" />} />
+            <TelemetryItem label="ОСНОВАНА" value="2026" />
+            <TelemetryItem label="ДИСЦИПЛИНА" value="FPV RACING" />
+            <TelemetryItem label="БАЗА" value="ТАТАРСТАН" />
           </div>
         </div>
       </div>

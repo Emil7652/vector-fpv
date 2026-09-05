@@ -12,11 +12,11 @@ function YoutubeIcon({ className }: { className?: string }) {
 }
 
 const footerLinks = [
-  { path: '/team', label: 'TEAM' },
-  { path: '/fleet', label: 'FLEET' },
-  { path: '/racing', label: 'RACING' },
-  { path: '/media', label: 'MEDIA' },
-  { path: '/partners', label: 'PARTNERS' },
+  { path: '/team', label: 'КОМАНДА' },
+  { path: '/fleet', label: 'ФЛОТ' },
+  { path: '/racing', label: 'ГОНКИ' },
+  { path: '/media', label: 'МЕДИА' },
+  { path: '/partners', label: 'ПАРТНЁРЫ' },
 ];
 
 export function Footer() {
@@ -57,7 +57,7 @@ export function Footer() {
                 transition={{ delay: 0.1 }}
               >
                 <h3 className="font-mono text-xs text-muted tracking-widest mb-4">
-                  NAVIGATION
+                  НАВИГАЦИЯ
                 </h3>
                 <ul className="space-y-3">
                   {footerLinks.map((link) => (
@@ -83,7 +83,7 @@ export function Footer() {
                 transition={{ delay: 0.2 }}
               >
                 <h3 className="font-mono text-xs text-muted tracking-widest mb-4">
-                  SOCIALS
+                  СОЦСЕТИ
                 </h3>
                 <div className="flex gap-3">
                   <a

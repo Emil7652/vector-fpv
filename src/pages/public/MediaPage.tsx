@@ -7,13 +7,13 @@ import { useMedia } from '@/hooks';
 import { LoadingState } from '@/components/ui';
 
 const categories = [
-  { value: 'ALL', label: 'ALL' },
-  { value: 'TRAINING', label: 'TRAINING' },
-  { value: 'RACING', label: 'RACING' },
-  { value: 'TEAM', label: 'TEAM' },
-  { value: 'ENGINEERING', label: 'ENGINEERING' },
-  { value: 'EVENTS', label: 'EVENTS' },
-  { value: 'BEHIND_THE_SCENES', label: 'BEHIND THE SCENES' },
+  { value: 'ALL', label: 'ВСЁ' },
+  { value: 'TRAINING', label: 'ТРЕНИРОВКИ' },
+  { value: 'RACING', label: 'ГОНКИ' },
+  { value: 'TEAM', label: 'КОМАНДА' },
+  { value: 'ENGINEERING', label: 'ИНЖИНИРИНГ' },
+  { value: 'EVENTS', label: 'СОБЫТИЯ' },
+  { value: 'BEHIND_THE_SCENES', label: 'ЗА КАДРОМ' },
 ] as const;
 
 export function MediaPage() {
@@ -32,7 +32,7 @@ export function MediaPage() {
         <section className="section bg-background">
           <div className="container">
             <SectionHeader
-              eyebrow="FROM THE FLIGHT LOG"
+              eyebrow="ИЗ БОРТОВОГО ЖУРНАЛА"
               title="Наш путь — это тоже часть соревнования."
               subtitle="Фото и видео из жизни команды."
             />
@@ -78,7 +78,7 @@ export function MediaPage() {
                 <div className="inline-flex items-center justify-center p-6 bg-surface rounded-full border border-border-subtle mb-6">
                   <Camera className="w-12 h-12 text-muted" />
                 </div>
-                <p className="font-mono text-sm text-muted mb-2">MEDIA LIBRARY — BUILDING</p>
+                <p className="font-mono text-sm text-muted mb-2">МЕДИАТЕКА — В РАЗРАБОТКЕ</p>
                 <p className="text-muted text-sm max-w-md mx-auto">
                   Фото и видео материалы будут добавлены в ближайшее время.<br />Следите за обновлениями!
                 </p>

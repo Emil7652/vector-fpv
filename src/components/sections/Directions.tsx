@@ -5,25 +5,25 @@ import { Plane, Wrench, Gamepad2, Video } from 'lucide-react';
 const directions = [
   {
     number: '01',
-    title: 'FPV RACING',
+    title: 'FPV ГОНОКИ',
     description: 'Тренировки, трассы, тайм-триалы и соревнования.',
     icon: Plane,
   },
   {
     number: '02',
-    title: 'ENGINEERING',
+    title: 'ИНЖИНИРИНГ',
     description: 'Сборка, настройка, ремонт и изучение беспилотных систем.',
     icon: Wrench,
   },
   {
     number: '03',
-    title: 'SIMULATION',
+    title: 'СИМУЛЯТОРЫ',
     description: 'Симуляторы и подготовка пилотов.',
     icon: Gamepad2,
   },
   {
     number: '04',
-    title: 'MEDIA',
+    title: 'МЕДИА',
     description: 'Видео, фотографии, истории команды и развитие собственного медиа.',
     icon: Video,
   },
@@ -34,7 +34,7 @@ export function Directions() {
     <section className="section bg-background-secondary">
       <div className="container">
         <SectionHeader
-          eyebrow="WHAT WE DO"
+          eyebrow="НАПРАВЛЕНИЯ"
           title="Четыре направления. Одна команда."
           subtitle="FPV — это не просто полёты. Это инженерия, медиа и соревнования."
         />

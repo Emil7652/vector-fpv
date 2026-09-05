@@ -89,9 +89,9 @@ function NotFoundPage() {
     <div className="min-h-screen bg-background flex items-center justify-center">
       <div className="text-center">
         <h1 className="font-display font-bold text-6xl text-white mb-4">404</h1>
-        <p className="text-muted mb-8">Page not found</p>
+        <p className="text-muted mb-8">Страница не найдена</p>
         <a href="/" className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-background font-display font-semibold text-sm rounded-md">
-          GO HOME
+          НА ГЛАВНУЮ
         </a>
       </div>
     </div>
