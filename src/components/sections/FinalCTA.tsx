@@ -21,7 +21,7 @@ export function FinalCTA() {
             УВИДИМСЯ В ВОЗДУХЕ.
           </p>
           <h2 className="font-display font-bold text-4xl md:text-5xl lg:text-6xl text-white mb-4">
-            VECTOR FPV
+            АмнямFPV
           </h2>
           <p className="font-mono text-accent text-lg tracking-widest mb-6">
             СТРОИМ. ЛЕТАЕМ. СОРЕВНУЕМСЯ.

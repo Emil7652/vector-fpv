@@ -35,7 +35,7 @@ export function Hero() {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="font-display font-bold text-5xl md:text-7xl lg:text-8xl text-white mb-4 tracking-tight"
           >
-            VECTOR FPV
+            АмнямFPV
           </motion.h1>
 
           <motion.p

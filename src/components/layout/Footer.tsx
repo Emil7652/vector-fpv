@@ -37,7 +37,7 @@ export function Footer() {
                 className="space-y-4"
               >
                 <h2 className="font-display font-bold text-2xl md:text-3xl text-white">
-                  VECTOR FPV
+                  АмнямFPV
                 </h2>
                 <p className="font-mono text-accent text-sm tracking-widest">
                   BUILD. FLY. RACE.
@@ -125,7 +125,7 @@ export function Footer() {
         <div className="py-6 border-t border-border-subtle">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-muted text-sm">
-              © {currentYear} VECTOR FPV
+              © {currentYear} АмнямFPV
             </p>
             <p className="font-mono text-xs text-muted tracking-widest">
               SEE YOU IN THE AIR.

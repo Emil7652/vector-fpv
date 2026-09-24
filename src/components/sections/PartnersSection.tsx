@@ -79,7 +79,7 @@ export function PartnersSection({ partners }: PartnersSectionProps) {
             viewport={{ once: true }}
           >
             <h3 className="font-display font-bold text-2xl md:text-3xl text-white text-center mb-4">
-              PARTNER WITH VECTOR
+              СТАНЬТЕ ПАРТНЁРОМ
             </h3>
             <p className="text-muted text-center mb-12 max-w-2xl mx-auto">
               Помогите нам построить команду следующего уровня.

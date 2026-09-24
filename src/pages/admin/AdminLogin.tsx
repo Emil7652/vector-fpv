@@ -117,10 +117,10 @@ export function AdminLogin() {
         {/* Logo */}
         <div className="text-center mb-8">
           <h1 className="font-display font-bold text-2xl text-white mb-2">
-            VECTOR FPV
+            АмнямFPV
           </h1>
           <p className="font-mono text-sm text-accent tracking-widest">
-            VECTOR CONTROL
+            ПАНЕЛЬ УПРАВЛЕНИЯ
           </p>
         </div>
 
@@ -142,7 +142,7 @@ export function AdminLogin() {
               label="Email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@vectorfpv.ru"
+              placeholder="admin@amnyamfpv.ru"
               required
             />
             <Input

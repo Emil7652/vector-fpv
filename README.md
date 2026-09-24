@@ -1,6 +1,6 @@
-# VECTOR FPV Website
+# АмнямFPV Website
 
-Production-ready сайт и админ-панель для молодёжной FPV-команды VECTOR FPV из Татарстана.
+Production-ready сайт и админ-панель для молодёжной FPV-команды АмнямFPV из Татарстана.
 
 ## Технологии
 
@@ -32,7 +32,7 @@ npm run dev
 
 ## Бренд
 
-- **Название**: VECTOR FPV
+- **Название**: АмнямFPV
 - **Слоган**: BUILD. FLY. RACE.
 - **Регион**: TATARSTAN, RUSSIA
 

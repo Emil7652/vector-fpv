@@ -128,7 +128,7 @@ CREATE TABLE IF NOT EXISTS team_stats (
 -- Site Settings table
 CREATE TABLE IF NOT EXISTS site_settings (
   id INTEGER PRIMARY KEY DEFAULT 1,
-  team_name TEXT NOT NULL DEFAULT 'VECTOR FPV',
+  team_name TEXT NOT NULL DEFAULT 'АмнямFPV',
   tagline TEXT NOT NULL DEFAULT '',
   description TEXT,
   email TEXT,
@@ -142,7 +142,7 @@ CREATE TABLE IF NOT EXISTS site_settings (
 );
 
 -- Insert defaults
-INSERT INTO site_settings (id, team_name, tagline) VALUES (1, 'VECTOR FPV', 'FPV Racing Team') ON CONFLICT (id) DO NOTHING;
+INSERT INTO site_settings (id, team_name, tagline) VALUES (1, 'АмнямFPV', 'FPV Racing Team') ON CONFLICT (id) DO NOTHING;
 INSERT INTO team_stats (id) VALUES (1) ON CONFLICT (id) DO NOTHING;
 
 -- Enable Row Level Security

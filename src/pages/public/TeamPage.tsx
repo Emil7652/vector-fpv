@@ -28,7 +28,7 @@ export function TeamPage() {
         <section className="section bg-background">
           <div className="container">
             <SectionHeader
-              eyebrow="VECTOR FPV"
+              eyebrow="АмнямFPV"
               title="MEET THE TEAM"
               subtitle="Люди за стиками."
             />

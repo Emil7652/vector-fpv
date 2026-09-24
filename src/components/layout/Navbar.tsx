@@ -46,7 +46,7 @@ export function Navbar() {
         <div className="container">
           <div className="flex items-center justify-between h-16 md:h-20">
             <Link to="/" className="font-display font-bold text-lg md:text-xl tracking-wider text-white">
-              VECTOR FPV
+              АмнямFPV
             </Link>
 
             <div className="hidden md:flex items-center gap-8">
@@ -115,7 +115,7 @@ function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             <div className="flex flex-col h-full">
               <div className="flex items-center justify-between p-4 border-b border-border-subtle">
                 <span className="font-display font-bold text-lg tracking-wider text-white">
-                  VECTOR FPV
+                  АмнямFPV
                 </span>
                 <button onClick={onClose} className="p-2 text-muted hover:text-white" aria-label="Close menu">
                   <X className="w-5 h-5" />
