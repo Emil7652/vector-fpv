@@ -117,7 +117,7 @@ export function AdminLogin() {
         {/* Logo */}
         <div className="text-center mb-8">
           <h1 className="font-display font-bold text-2xl text-white mb-2">
-            АмнямFPV
+            AtlantFPV
           </h1>
           <p className="font-mono text-sm text-accent tracking-widest">
             ПАНЕЛЬ УПРАВЛЕНИЯ
@@ -142,7 +142,7 @@ export function AdminLogin() {
               label="Email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@amnyamfpv.ru"
+              placeholder="admin@atlantfpv.ru"
               required
             />
             <Input

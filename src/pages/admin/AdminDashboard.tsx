@@ -15,7 +15,7 @@ export function AdminDashboard() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="font-display font-bold text-2xl md:text-3xl text-white mb-2">
-          АМНЯМ CONTROL
+          ATLANT CONTROL
         </h1>
         <p className="text-muted">Обзор панели управления</p>
       </div>

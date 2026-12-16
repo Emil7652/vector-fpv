@@ -44,7 +44,7 @@ export function AdminSidebar() {
     <>
       {/* Mobile Header */}
       <div className="fixed top-0 left-0 right-0 h-16 bg-surface border-b border-border-subtle z-40 md:hidden flex items-center justify-between px-4">
-        <span className="font-display font-bold text-lg text-white">АМНЯМ CONTROL</span>
+        <span className="font-display font-bold text-lg text-white">ATLANT CONTROL</span>
         <button
           onClick={() => setIsOpen(!isOpen)}
           className="p-2 text-muted hover:text-white"
@@ -73,7 +73,7 @@ export function AdminSidebar() {
         <div className="flex flex-col h-full pt-20 md:pt-0">
           {/* Header */}
           <div className="p-6 border-b border-border-subtle hidden md:block">
-            <h1 className="font-display font-bold text-lg text-white">АМНЯМ CONTROL</h1>
+            <h1 className="font-display font-bold text-lg text-white">ATLANT CONTROL</h1>
             <p className="font-mono text-xs text-muted mt-1">Панель управления</p>
           </div>
 

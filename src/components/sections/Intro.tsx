@@ -24,7 +24,7 @@ export function Intro() {
             />
             <div className="space-y-6 text-muted">
               <p className="text-base md:text-lg leading-relaxed">
-                АмнямFPV — это молодёжная команда, созданная вокруг FPV Racing, инженерии и технологий.
+                AtlantFPV — это молодёжная команда, созданная вокруг FPV Racing, инженерии и технологий.
               </p>
               <p className="text-base md:text-lg leading-relaxed">
                 Мы начинаем с малого: тренируемся, изучаем симуляторы, собираем и настраиваем технику и постепенно готовимся выйти на соревновательный уровень.
@@ -47,7 +47,7 @@ export function Intro() {
               {siteSettings?.hero_image ? (
                 <img
                   src={siteSettings.hero_image}
-                  alt="АмнямFPV Team"
+                  alt="AtlantFPV Team"
                   className="w-full h-full object-cover"
                 />
               ) : (

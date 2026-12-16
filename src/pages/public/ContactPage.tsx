@@ -19,7 +19,7 @@ export function ContactPage() {
   const vkUrl = siteSettings?.vk || 'https://vk.com';
   const telegramUrl = siteSettings?.telegram || 'https://t.me';
   const youtubeUrl = siteSettings?.youtube || 'https://youtube.com';
-  const email = siteSettings?.email || 'contact@amnyamfpv.ru';
+  const email = siteSettings?.email || 'contact@atlantfpv.ru';
 
   return (
     <>
@@ -46,19 +46,19 @@ export function ContactPage() {
                 <ContactCard
                   icon={<VkIcon />}
                   label="VKONTAKTE"
-                  value="АмнямFPV"
+                  value="AtlantFPV"
                   href={vkUrl}
                 />
                 <ContactCard
                   icon={<Send className="w-6 h-6" />}
                   label="TELEGRAM"
-                  value="@amnyamfpv"
+                  value="@atlantfpv"
                   href={telegramUrl}
                 />
                 <ContactCard
                   icon={<YoutubeIcon className="w-6 h-6" />}
                   label="YOUTUBE"
-                  value="АмнямFPV"
+                  value="AtlantFPV"
                   href={youtubeUrl}
                 />
                 <ContactCard

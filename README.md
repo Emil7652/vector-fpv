@@ -1,6 +1,6 @@
-# АмнямFPV Website
+# AtlantFPV Website
 
-Production-ready сайт и админ-панель для молодёжной FPV-команды АмнямFPV из Татарстана.
+Production-ready сайт и админ-панель для молодёжной FPV-команды AtlantFPV из Татарстана.
 
 ## Технологии
 
@@ -32,14 +32,14 @@ npm run dev
 
 ## Бренд
 
-- **Название**: АмнямFPV
+- **Название**: AtlantFPV
 - **Слоган**: BUILD. FLY. RACE.
 - **Регион**: TATARSTAN, RUSSIA
 
 ### Цветовая палитра
 
 - Background: `#050505`
-- Accent: `#B8FF00`
+- Accent: `#00BFFF` (Deep Sky Blue)
 
 ## License
 
