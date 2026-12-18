@@ -80,14 +80,14 @@ export function TeamMemberPage() {
 
                 {hasStats ? (
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
-                    <StatCard icon={<Clock className="w-5 h-5" />} label="FLIGHTS" value={member.stats?.flights} />
-                    <StatCard icon={<Target className="w-5 h-5" />} label="BEST LAP" value={member.stats?.best_lap ? `${member.stats.best_lap}s` : undefined} />
-                    <StatCard icon={<Users className="w-5 h-5" />} label="RACES" value={member.stats?.races} />
-                    <StatCard icon={<Trophy className="w-5 h-5" />} label="WINS" value={member.stats?.wins} />
+                    <StatCard icon={<Clock className="w-5 h-5" />} label="ПОЛЁТОВ" value={member.stats?.flights} />
+                    <StatCard icon={<Target className="w-5 h-5" />} label="ЛУЧШИЙ КРУГ" value={member.stats?.best_lap ? `${member.stats.best_lap}s` : undefined} />
+                    <StatCard icon={<Users className="w-5 h-5" />} label="ГОНОК" value={member.stats?.races} />
+                    <StatCard icon={<Trophy className="w-5 h-5" />} label="ПОБЕД" value={member.stats?.wins} />
                   </div>
                 ) : (
                   <div className="bg-surface border border-border-subtle rounded-lg p-6 mb-8">
-                    <p className="font-mono text-xs text-muted tracking-widest">SEASON 01 — BUILDING DATA</p>
+                    <p className="font-mono text-xs text-muted tracking-widest">СЕЗОН 01 — СБОР ДАННЫХ</p>
                     <p className="text-muted text-sm mt-2">Статистика будет доступна после первых соревнований</p>
                   </div>
                 )}

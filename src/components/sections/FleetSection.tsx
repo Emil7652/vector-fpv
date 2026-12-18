@@ -45,7 +45,7 @@ export function FleetSection({ aircraft }: FleetSectionProps) {
             >
               <Link to="/fleet">
                 <Button variant="outline" rightIcon={<ArrowRight className="w-4 h-4" />}>
-                  VIEW FULL FLEET
+                  ПОСМОТРЕТЬ ПОЛНЫЙ ФЛОТ
                 </Button>
               </Link>
             </motion.div>

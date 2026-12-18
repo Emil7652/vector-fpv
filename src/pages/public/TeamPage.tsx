@@ -29,7 +29,7 @@ export function TeamPage() {
           <div className="container">
             <SectionHeader
               eyebrow="AtlantFPV"
-              title="MEET THE TEAM"
+              title="ПОЗНАКОМЬТЕСЬ С КОМАНДОЙ"
               subtitle="Люди за стиками."
             />
           </div>
@@ -57,7 +57,7 @@ export function TeamPage() {
                   <Users className="w-12 h-12 text-muted" />
                 </div>
                 <p className="font-mono text-sm text-muted mb-2">
-                  TEAM BUILDING — IN PROGRESS
+                  ФОРМИРОВАНИЕ КОМАНДЫ — В ПРОЦЕССЕ
                 </p>
                 <p className="text-muted text-sm max-w-md mx-auto">
                   Участники команды будут добавлены в ближайшее время. Следите за обновлениями!

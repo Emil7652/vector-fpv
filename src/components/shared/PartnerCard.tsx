@@ -7,10 +7,10 @@ interface PartnerCardProps {
 }
 
 const partnerTypeLabels: Record<string, string> = {
-  MAIN_PARTNER: 'Main Partner',
-  TECH_PARTNER: 'Tech Partner',
-  MEDIA_PARTNER: 'Media Partner',
-  EVENT_PARTNER: 'Event Partner',
+  MAIN_PARTNER: 'Главный партнёр',
+  TECH_PARTNER: 'Технический партнёр',
+  MEDIA_PARTNER: 'Медиа-партнёр',
+  EVENT_PARTNER: 'Партнёр мероприятий',
 };
 
 const partnerTypeColors: Record<string, string> = {
@@ -72,7 +72,7 @@ export function PartnerCard({ partner }: PartnerCardProps) {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-sm text-muted hover:text-white transition-colors"
           >
-            <span>Visit website</span>
+            <span>Сайт партнёра</span>
             <ExternalLink className="w-4 h-4" />
           </a>
         )}

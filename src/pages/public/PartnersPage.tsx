@@ -7,10 +7,10 @@ import { Button, LoadingState } from '@/components/ui';
 import { usePartners } from '@/hooks';
 
 const partnerBenefits = [
-  { icon: Eye, title: 'BRAND VISIBILITY', description: 'Логотип партнёра на сайте, форме, мероприятиях и медиаматериалах.' },
-  { icon: Video, title: 'CONTENT', description: 'Интеграции, обзоры, фотографии и видеоматериалы.' },
-  { icon: Calendar, title: 'EVENTS', description: 'Присутствие бренда на школьных и FPV-мероприятиях.' },
-  { icon: Users, title: 'COMMUNITY', description: 'Поддержка молодёжного технического сообщества.' },
+  { icon: Eye, title: 'ВИДИМОСТЬ БРЕНДА', description: 'Логотип партнёра на сайте, форме, мероприятиях и медиаматериалах.' },
+  { icon: Video, title: 'КОНТЕНТ', description: 'Интеграции, обзоры, фотографии и видеоматериалы.' },
+  { icon: Calendar, title: 'МЕРОПРИЯТИЯ', description: 'Присутствие бренда на школьных и FPV-мероприятиях.' },
+  { icon: Users, title: 'СООБЩЕСТВО', description: 'Поддержка молодёжного технического сообщества.' },
 ];
 
 export function PartnersPage() {
@@ -24,7 +24,7 @@ export function PartnersPage() {
         <section className="section bg-background">
           <div className="container">
             <SectionHeader
-              eyebrow="BUILT WITH PARTNERS"
+              eyebrow="С ПАРТНЁРАМИ"
               title="Большие команды начинаются с маленьких шагов."
               subtitle="Мы ищем компании и организации, которые хотят поддержать развитие молодёжного FPV Racing, инженерного образования и технического творчества."
             />
@@ -86,7 +86,7 @@ export function PartnersPage() {
 
                 <div className="text-center">
                   <Link to="/contact">
-                    <Button rightIcon={<ArrowRight className="w-4 h-4" />}>BECOME A PARTNER</Button>
+                    <Button rightIcon={<ArrowRight className="w-4 h-4" />}>СТАТЬ ПАРТНЁРОМ</Button>
                   </Link>
                 </div>
               </motion.div>

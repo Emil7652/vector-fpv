@@ -9,6 +9,7 @@ const navLinks = [
   { path: '/racing', label: 'ГОНКИ' },
   { path: '/media', label: 'МЕДИА' },
   { path: '/partners', label: 'ПАРТНЁРЫ' },
+  { path: '/events', label: 'СОБЫТИЯ' },
 ];
 
 export function Navbar() {

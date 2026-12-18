@@ -17,18 +17,18 @@ import { useState } from 'react';
 import { supabase } from '@/lib/supabase';
 
 const navItems = [
-  { path: '/admin', label: 'Overview', icon: LayoutDashboard, exact: true },
-  { path: '/admin/team', label: 'Team', icon: Users },
-  { path: '/admin/fleet', label: 'Fleet', icon: Plane },
-  { path: '/admin/news', label: 'News', icon: FileText },
-  { path: '/admin/media', label: 'Media', icon: Camera },
-  { path: '/admin/events', label: 'Events', icon: Calendar },
-  { path: '/admin/partners', label: 'Partners', icon: Handshake },
-  { path: '/admin/roadmap', label: 'Roadmap', icon: Map },
+  { path: '/admin', label: 'Обзор', icon: LayoutDashboard, exact: true },
+  { path: '/admin/team', label: 'Команда', icon: Users },
+  { path: '/admin/fleet', label: 'Флот', icon: Plane },
+  { path: '/admin/news', label: 'Новости', icon: FileText },
+  { path: '/admin/media', label: 'Медиа', icon: Camera },
+  { path: '/admin/events', label: 'События', icon: Calendar },
+  { path: '/admin/partners', label: 'Партнёры', icon: Handshake },
+  { path: '/admin/roadmap', label: 'Дорожная карта', icon: Map },
 ];
 
 const bottomNavItems = [
-  { path: '/admin/settings', label: 'Settings', icon: Settings },
+  { path: '/admin/settings', label: 'Настройки', icon: Settings },
 ];
 
 export function AdminSidebar() {
@@ -136,7 +136,7 @@ export function AdminSidebar() {
               className="flex items-center gap-3 px-4 py-3 w-full rounded-md text-sm font-mono tracking-wide text-muted hover:text-white hover:bg-surface-hover transition-colors"
             >
               <LogOut className="w-5 h-5" />
-              Logout
+              ВЫЙТИ
             </button>
           </div>
                 </div>

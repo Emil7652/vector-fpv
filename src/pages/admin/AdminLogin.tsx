@@ -139,7 +139,7 @@ export function AdminLogin() {
           <div className="space-y-4">
             <Input
               type="email"
-              label="Email"
+              label="Электронная почта"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="admin@atlantfpv.ru"

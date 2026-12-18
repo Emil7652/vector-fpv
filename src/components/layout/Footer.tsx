@@ -17,6 +17,7 @@ const footerLinks = [
   { path: '/racing', label: 'ГОНКИ' },
   { path: '/media', label: 'МЕДИА' },
   { path: '/partners', label: 'ПАРТНЁРЫ' },
+  { path: '/events', label: 'СОБЫТИЯ' },
 ];
 
 export function Footer() {
@@ -40,10 +41,10 @@ export function Footer() {
                   AtlantFPV
                 </h2>
                 <p className="font-mono text-accent text-sm tracking-widest">
-                  BUILD. FLY. RACE.
+                  СТРОИМ. ЛЕТАЕМ. ГОНИМ.
                 </p>
                 <p className="text-muted text-sm">
-                  TATARSTAN • RUSSIA
+                  ТАТАРСТАН • РОССИЯ
                 </p>
               </motion.div>
             </div>
@@ -128,7 +129,7 @@ export function Footer() {
               © {currentYear} AtlantFPV
             </p>
             <p className="font-mono text-xs text-muted tracking-widest">
-              SEE YOU IN THE AIR.
+              ВСТРЕТИМСЯ В НЕБЕ.
             </p>
           </div>
         </div>

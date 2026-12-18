@@ -16,7 +16,7 @@ export function NewsPage() {
         <section className="section bg-background">
           <div className="container">
             <SectionHeader
-              eyebrow="NEWS"
+              eyebrow="НОВОСТИ"
               title="Последние новости"
               subtitle="Обновления команды, события и достижения."
             />
@@ -45,7 +45,7 @@ export function NewsPage() {
                 <div className="inline-flex items-center justify-center p-6 bg-surface rounded-full border border-border-subtle mb-6">
                   <FileText className="w-12 h-12 text-muted" />
                 </div>
-                <p className="font-mono text-sm text-muted mb-2">NEWS — COMING SOON</p>
+                <p className="font-mono text-sm text-muted mb-2">НОВОСТИ — СКОРО</p>
                 <p className="text-muted text-sm max-w-md mx-auto">
                   Новости команды будут публиковаться здесь.<br />Следите за обновлениями!
                 </p>

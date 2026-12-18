@@ -26,7 +26,7 @@ export function Hero() {
             transition={{ delay: 0.2 }}
             className="font-mono text-xs text-muted tracking-widest mb-6"
           >
-            TATARSTAN • RUSSIA • EST. 2026
+            ТАТАРСТАН • РОССИЯ • ОСНОВАНА В 2026
           </motion.p>
 
           <motion.h1
@@ -44,7 +44,7 @@ export function Hero() {
             transition={{ delay: 0.5 }}
             className="font-mono text-accent text-lg md:text-xl tracking-widest mb-8"
           >
-            BUILD. FLY. RACE.
+            СТРОИМ. ЛЕТАЕМ. ГОНИМ.
           </motion.p>
 
           <motion.p
@@ -64,7 +64,7 @@ export function Hero() {
             transition={{ delay: 0.7 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
-                        <Link
+            <Link
               to="/team"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-accent text-background font-display font-bold text-sm tracking-wide rounded-md hover:bg-accent-hover transition-colors shadow-lg shadow-accent/20"
             >
@@ -72,10 +72,10 @@ export function Hero() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              to="/racing"
+              to="/events"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/30 text-white font-display font-bold text-sm tracking-wide rounded-md hover:bg-white/20 transition-colors"
             >
-              НАШ ПУТЬ
+              СОБЫТИЯ
             </Link>
           </motion.div>
         </motion.div>

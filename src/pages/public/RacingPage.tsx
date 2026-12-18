@@ -26,7 +26,7 @@ export function RacingPage() {
         <section className="section bg-background">
           <div className="container">
             <SectionHeader
-              eyebrow="RACING"
+              eyebrow="ГОНКИ"
               title="Скорость измеряется временем."
               subtitle="Трассы, тайм-триалы и соревнования."
             />

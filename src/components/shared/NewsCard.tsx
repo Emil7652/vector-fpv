@@ -8,7 +8,7 @@ interface NewsCardProps {
 }
 
 export function NewsCard({ article }: NewsCardProps) {
-  const formattedDate = new Date(article.created_at).toLocaleDateString('en-US', {
+  const formattedDate = new Date(article.created_at).toLocaleDateString('ru-RU', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -83,7 +83,7 @@ export function NewsCard({ article }: NewsCardProps) {
 
           {/* Read More */}
           <div className="flex items-center gap-2 text-sm text-muted group-hover:text-white transition-colors">
-            <span>Read article</span>
+            <span>Читать статью</span>
             <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
           </div>
         </div>

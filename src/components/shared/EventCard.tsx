@@ -21,7 +21,7 @@ const statusBackgrounds: Record<string, string> = {
 
 export function EventCard({ event }: EventCardProps) {
   const eventDate = new Date(event.date);
-  const formattedDate = eventDate.toLocaleDateString('en-US', {
+  const formattedDate = eventDate.toLocaleDateString('ru-RU', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -95,7 +95,7 @@ export function EventCard({ event }: EventCardProps) {
           {event.participants && event.participants.length > 0 && (
             <div className="flex items-center gap-2 text-muted">
               <Users className="w-4 h-4" />
-              <span className="text-sm">{event.participants.length} pilots</span>
+              <span className="text-sm">{event.participants.length} пилотов</span>
             </div>
           )}
         </div>

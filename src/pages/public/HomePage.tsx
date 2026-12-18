@@ -5,15 +5,17 @@ import {
   Directions,
   TeamSection,
   FleetSection,
+  EventsSection,
   RoadmapSection,
   PartnersSection,
   FinalCTA,
 } from '@/components/sections';
-import { useTeam, useAircraft, usePartners, useRoadmap } from '@/hooks';
+import { useTeam, useAircraft, useEvents, usePartners, useRoadmap } from '@/hooks';
 
 export function HomePage() {
   const { members: teamMembers } = useTeam();
   const { aircraft } = useAircraft();
+  const { events } = useEvents();
   const { partners } = usePartners();
   const { items: roadmapItems } = useRoadmap();
 
@@ -26,6 +28,7 @@ export function HomePage() {
         <Directions />
         <TeamSection members={teamMembers} />
         <FleetSection aircraft={aircraft} />
+        <EventsSection events={events} />
         <RoadmapSection items={roadmapItems} />
         <PartnersSection partners={partners} />
         <FinalCTA />

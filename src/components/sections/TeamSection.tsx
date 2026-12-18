@@ -16,7 +16,7 @@ export function TeamSection({ members }: TeamSectionProps) {
     <section className="section bg-background">
       <div className="container">
         <SectionHeader
-          eyebrow="MEET THE TEAM"
+          eyebrow="ПОЗНАКОМЬТЕСЬ С КОМАНДОЙ"
           title="Люди за стиками."
           subtitle="Наша команда — это пилоты, инженеры и творцы."
         />
@@ -45,7 +45,7 @@ export function TeamSection({ members }: TeamSectionProps) {
             >
               <Link to="/team">
                 <Button variant="outline" rightIcon={<ArrowRight className="w-4 h-4" />}>
-                  VIEW ALL TEAM
+                  ПОСМОТРЕТЬ ВСЕХ УЧАСТНИКОВ
                 </Button>
               </Link>
             </motion.div>
@@ -56,7 +56,7 @@ export function TeamSection({ members }: TeamSectionProps) {
               <Users className="w-8 h-8 text-muted" />
             </div>
             <p className="font-mono text-sm text-muted">
-              TEAM BUILDING — IN PROGRESS
+              ФОРМИРОВАНИЕ КОМАНДЫ — В ПРОЦЕССЕ
             </p>
             <p className="text-muted text-sm mt-2">
               Участники команды будут добавлены в ближайшее время

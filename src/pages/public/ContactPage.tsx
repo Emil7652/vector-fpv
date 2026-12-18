@@ -45,13 +45,13 @@ export function ContactPage() {
               >
                 <ContactCard
                   icon={<VkIcon />}
-                  label="VKONTAKTE"
+                  label="ВКОНТАКТЕ"
                   value="AtlantFPV"
                   href={vkUrl}
                 />
                 <ContactCard
                   icon={<Send className="w-6 h-6" />}
-                  label="TELEGRAM"
+                  label="ТЕЛЕГРАМ"
                   value="@atlantfpv"
                   href={telegramUrl}
                 />
@@ -63,7 +63,7 @@ export function ContactPage() {
                 />
                 <ContactCard
                   icon={<Mail className="w-6 h-6" />}
-                  label="EMAIL"
+                  label="ПОЧТА"
                   value={email}
                   href={`mailto:${email}`}
                 />

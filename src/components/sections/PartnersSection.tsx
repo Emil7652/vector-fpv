@@ -12,22 +12,22 @@ interface PartnersSectionProps {
 const partnerBenefits = [
   {
     icon: Eye,
-    title: 'BRAND VISIBILITY',
+    title: 'ВИДИМОСТЬ БРЕНДА',
     description: 'Логотип партнёра на сайте, форме, мероприятиях и медиаматериалах.',
   },
   {
     icon: Video,
-    title: 'CONTENT',
+    title: 'КОНТЕНТ',
     description: 'Интеграции, обзоры, фотографии и видеоматериалы.',
   },
   {
     icon: Calendar,
-    title: 'EVENTS',
+    title: 'МЕРОПРИЯТИЯ',
     description: 'Присутствие бренда на школьных и FPV-мероприятиях.',
   },
   {
     icon: Users,
-    title: 'COMMUNITY',
+    title: 'СООБЩЕСТВО',
     description: 'Поддержка молодёжного технического сообщества.',
   },
 ];
@@ -37,7 +37,7 @@ export function PartnersSection({ partners }: PartnersSectionProps) {
     <section className="section bg-background-secondary">
       <div className="container">
         <SectionHeader
-          eyebrow="BUILT WITH PARTNERS"
+          eyebrow="С ПАРТНЁРАМИ"
           title="Большие команды начинаются с маленьких шагов."
           subtitle="Мы ищем компании и организации, которые хотят поддержать развитие молодёжного FPV Racing, инженерного образования и технического творчества."
         />
@@ -113,7 +113,7 @@ export function PartnersSection({ partners }: PartnersSectionProps) {
             <div className="text-center">
               <Link to="/contact">
                 <Button rightIcon={<ArrowRight className="w-4 h-4" />}>
-                  BECOME A PARTNER
+                  СТАТЬ ПАРТНЁРОМ
                 </Button>
               </Link>
             </div>
