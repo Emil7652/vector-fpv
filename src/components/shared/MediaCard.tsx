@@ -7,6 +7,15 @@ interface MediaCardProps {
   item: MediaItem;
 }
 
+const categoryLabels: Record<string, string> = {
+  TRAINING: 'ТРЕНИРОВКИ',
+  RACING: 'ГОНКИ',
+  TEAM: 'КОМАНДА',
+  ENGINEERING: 'ИНЖИНИРИНГ',
+  EVENTS: 'СОБЫТИЯ',
+  BEHIND_THE_SCENES: 'ЗА КАДРОМ',
+};
+
 const categoryColors: Record<string, string> = {
   TRAINING: 'text-blue-500',
   RACING: 'text-accent',
@@ -16,7 +25,13 @@ const categoryColors: Record<string, string> = {
   BEHIND_THE_SCENES: 'text-pink-500',
 };
 
-const typeIcons = {
+const typeLabels: Record<string, string> = {
+  PHOTO: 'ФОТО',
+  VIDEO: 'ВИДЕО',
+  SHORT: 'SHORT',
+};
+
+const typeIcons: Record<string, React.ReactNode> = {
   PHOTO: (
     <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
       <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
@@ -84,7 +99,7 @@ export function MediaCard({ item }: MediaCardProps) {
             {/* Type indicator */}
             <div className="absolute top-3 left-3 flex items-center gap-1.5 px-2 py-1 bg-background/80 backdrop-blur-sm rounded-full">
               <span className="text-muted">{typeIcons[item.type]}</span>
-              <span className="font-mono text-xs text-muted">{item.type}</span>
+              <span className="font-mono text-xs text-muted">{typeLabels[item.type] || item.type}</span>
             </div>
 
             {/* Play button for videos */}
@@ -114,7 +129,7 @@ export function MediaCard({ item }: MediaCardProps) {
           <div className="p-4">
             {/* Category */}
             <p className={`font-mono text-xs tracking-widest mb-2 ${categoryColors[item.category]}`}>
-              {item.category.replace(/_/g, ' ')}
+              {categoryLabels[item.category] || item.category.replace(/_/g, ' ')}
             </p>
 
             {/* Title */}

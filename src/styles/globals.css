@@ -12,8 +12,8 @@
   --color-surface-hover: #1a1a1e;
   --color-white: #F5F5F5;
   --color-muted: #85858C;
-  --color-accent: #B8FF00;
-  --color-accent-hover: #a8eb00;
+  --color-accent: #00BFFF;
+  --color-accent-hover: #00a8e6;
   --color-border: #2a2a2e;
   --color-border-subtle: #1a1a1e;
   
@@ -40,15 +40,15 @@
 
 /* Explicit color utilities for Tailwind v4 */
 @layer utilities {
-  .bg-accent { background-color: #B8FF00 !important; color: #050505 !important; }
-  .bg-accent-hover { background-color: #a8eb00 !important; color: #050505 !important; }
-  .text-accent { color: #B8FF00 !important; }
-  .border-accent { border-color: #B8FF00 !important; }
+  .bg-accent { background-color: #00BFFF !important; color: #050505 !important; }
+  .bg-accent-hover { background-color: #00a8e6 !important; color: #050505 !important; }
+  .text-accent { color: #00BFFF !important; }
+  .border-accent { border-color: #00BFFF !important; }
   .text-background { color: #050505 !important; }
-  .hover\:bg-accent:hover { background-color: #B8FF00 !important; color: #050505 !important; }
-  .hover\:bg-accent-hover:hover { background-color: #a8eb00 !important; color: #050505 !important; }
-  .hover\:text-accent:hover { color: #B8FF00 !important; }
-  .hover\:border-accent:hover { border-color: #B8FF00 !important; }
+  .hover\:bg-accent:hover { background-color: #00BFFF !important; color: #050505 !important; }
+  .hover\:bg-accent-hover:hover { background-color: #00a8e6 !important; color: #050505 !important; }
+  .hover\:text-accent:hover { color: #00BFFF !important; }
+  .hover\:border-accent:hover { border-color: #00BFFF !important; }
 }
 
 /* Base Styles */
@@ -173,7 +173,7 @@ select {
 }
 
 .accent-glow {
-  box-shadow: 0 0 30px rgba(184, 255, 0, 0.15);
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.15);
 }
 
 .border-gradient {
